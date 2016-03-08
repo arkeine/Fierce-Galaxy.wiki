@@ -7,3 +7,6 @@ Décrire le protocole de communication entre le client et le serveur.
 ## Connexion
 ### Description
 
+_ _
+
+2a.
