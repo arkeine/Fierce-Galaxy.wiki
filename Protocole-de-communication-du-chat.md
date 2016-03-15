@@ -5,8 +5,6 @@ Les trames de communication du chat listé ci-dessous sont à encapsuler dans le
 
 # Protocole
 
-Les messages sont regroupées par groupes de fonctionnalité
-
 ## Envoi message
 
 Le client veux poster un message sur le canal courant
