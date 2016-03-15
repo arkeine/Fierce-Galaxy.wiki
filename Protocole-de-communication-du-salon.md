@@ -23,8 +23,8 @@ Le format des maps est détaillé plus bas
 
 Le client envoi une map personnalisé au serveur. Ensuite le serveur la diffuse à tous les clients
 
-1. C->S "<MAP**:**CUSTOM**:**_description map_>"
-1. S->C* "<MAP**:**CUSTOM**:**_description map_"
+1. C->S "MAP**:**CUSTOM**:**_description map_"
+1. S->C* "MAP**:**CUSTOM**:**_description map_"
 
 Le format de la description des maps est détaillé plus bas
 
@@ -34,7 +34,7 @@ Le format de la description des maps est détaillé plus bas
 Le client propriétaire du salon selectionne une map (existante). Ensuite le serveur la diffuse à tous les clients
 
 1. C->S "MAP**:**SET**:**_nom de la map_"
-1. S->C* "<MAP**:**SET**:**_description map_"
+1. S->C* "MAP**:**SET**:**_description map_"
 
 Le format de la description des maps est détaillé plus bas
 
