@@ -14,12 +14,11 @@ Le client demande au serveur la liste des salons ouvert
 
 La liste des salons répond au format suivant:
 
-- <salon_1><salon_2><salon_3>
+- \<salon_1\>\<salon_2\>\<salon_3\>
 
 Les salons répondent au format suivant:
 
 - \<identifiant_salon**:**nom_salon**:**nb_joueur_max**:**nb_joueurs_actuel**:**map_actuelle\>
-
 
 
 ## Création d'un nouveau salon
