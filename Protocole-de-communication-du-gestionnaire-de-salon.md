@@ -18,7 +18,7 @@ La liste des salons répond au format suivant:
 
 Les salons répondent au format suivant:
 
-- <identifiant_salon**:**nom_salon**:**nb_joueur_max**:**nb_joueurs_actuel**:**map_actuelle>
+- \<identifiant_salon**:**nom_salon**:**nb_joueur_max**:**nb_joueurs_actuel**:**map_actuelle\>
 
 
 
