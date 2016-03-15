@@ -35,8 +35,8 @@ Les codes d'erreur suivants sont possible:
 
 Le client se connecte au serveur pour la première fois. Le serveur fourni un jeton unique au client.
 
-1. C->S "CONNECT:_pseudo_"
-1. S->C "CONNECT:_jeton unique_"
+1. C->S "CONNECT**:**_pseudo_"
+1. S->C "CONNECT**:**_jeton unique_"
 
 ### Déconnexion
 
