@@ -49,6 +49,14 @@ Le client peut émettre un ping au serveur afin de lui faire savoir qu'il est to
 
 1. C->S "PING:_jeton unique_"
 
+### Autres commandes
+
+Le client qui veut émettre d'autres commandes présentes ci-dessous doit les encapsuler dans la trame suivante
+
+**Demande**
+
+1. C->S "COMmAND:_jeton unique_:_contenu de la commande_"
+
 ## Messagerie
 ### Envoi message
 
@@ -72,4 +80,7 @@ Le serveur change le canal courant du client
 
 **Demande**
 
-1. S->C "MES:SETCAN:_titre du salon_"
+1. S->C "MES:SETCAN:_titre du canal_"
+
+## Salon
+
