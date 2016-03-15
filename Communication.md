@@ -12,9 +12,12 @@ Le sens de l'envoi de la trame est défini à l'aide de la notation:
 * C->S pour client vers serveur
 * S->C pour serveur vers client
 
-# Cas de communication
+# Situations de communication
 
-## Connexion
+Les situations sont regroupées par groupes de fonctionnalité
+
+##Authentification
+### Connexion
 
 Le client se connecte au serveur pour la première fois
 
@@ -28,9 +31,9 @@ Le client se connecte au serveur pour la première fois
 
 **Réponse négative**
 
-1. S->C "C_ERR:_numero d'erreur_" //En cas d'échec
+1. S->C "C_ERR:_numero d'erreur_" 
 
-## Déconnexion
+### Déconnexion
 
 Le client informe le serveur qu'il se déconnecte. Le client faisant la demande doit être celui qui à initié la connexion.
 
@@ -38,10 +41,35 @@ Le client informe le serveur qu'il se déconnecte. Le client faisant la demande 
 
 1. C->S "DISCONNECT:_jeton unique_"
 
-## Ping
+### Ping
 
-Le client doit émettre à interval régulier un ping au serveur afin de lui faire savoir qu'il est toujours présent.
+Le client peut émettre un ping au serveur afin de lui faire savoir qu'il est toujours présent, si il n'a pas fait d'autres communications.
 
 **Demande**
 
 1. C->S "PING:_jeton unique_"
+
+## Messagerie
+### Envoi message
+
+Le client veux poster un message sur le canal courant
+
+**Demande**
+
+1. C->S "MES:POST:_jeton unique_:_message_"
+
+### Réception de message
+
+Le serveur notifie le client d'un nouveau message dans son canal courant
+
+**Demande**
+
+1. S->C "MES:DELIVERY:_pseudo du posteur_:_horodatage_:_message_"
+
+### Changement de canal
+
+Le serveur change le canal courant du client
+
+**Demande**
+
+1. S->C "MES:SETCAN:_titre du salon_"
