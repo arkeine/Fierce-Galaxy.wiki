@@ -9,16 +9,16 @@ Les trames de communication du chat listé ci-dessous sont à encapsuler dans le
 
 Le client demande au serveur la liste des salons ouvert
 
-1. C->S "<ROOM**:**LIST>"
-1. S->C "<ROOM**:**LIST**:**_liste des salons_>"
+1. C->S "ROOM**:**LIST"
+1. S->C "ROOM**:**LIST**:**_liste des salons_"
 
 La liste des salons répond au format suivant:
 
-    <salon_1><salon_2><salon_3>
+- <salon_1><salon_2><salon_3>
 
 Les salons répondent au format suivant:
 
-    <identifiant_salon**:**nom_salon**:**nb_joueur_max**:**nb_joueurs_actuel**:**map_actuelle>
+- <identifiant_salon**:**nom_salon**:**nb_joueur_max**:**nb_joueurs_actuel**:**map_actuelle>
 
 
 
@@ -26,8 +26,8 @@ Les salons répondent au format suivant:
 
 Le client demande au serveur la création d'un salon
 
-1. C->S "<ROOM**:**NEW>"
-1. S->C "<ROOM**:**NEW**:**_identifiant salon_"
+1. C->S "ROOM**:**NEW"
+1. S->C "ROOM**:**NEW**:**_identifiant salon_"
 
 L'identifiant du salon est un nombre entier
 
@@ -36,7 +36,7 @@ L'identifiant du salon est un nombre entier
 
 Le client demande au serveur la suppression d'un salon qu'il a initialement créé
 
-1. C->S "<ROOM**:**DELETE**:**_identifiant salon_>"
+1. C->S "ROOM**:**DELETE**:**_identifiant salon_"
 
 L'identifiant du salon est un nombre entier
 
@@ -45,6 +45,6 @@ L'identifiant du salon est un nombre entier
 
 Le client entre dans un salon
 
-1. C->S "<ROOM**:**JOIN**:**_identifiant salon_>"
+1. C->S "ROOM**:**JOIN**:**_identifiant salon_"
 
 L'identifiant du salon est un nombre entier
