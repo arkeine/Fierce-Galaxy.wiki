@@ -29,3 +29,19 @@ Le client se connecte au serveur pour la première fois
 **Réponse négative**
 
 1. S->C "C_ERR:_numero d'erreur_" //En cas d'échec
+
+## Déconnexion
+
+Le client informe le serveur qu'il se déconnecte. Le client faisant la demande doit être celui qui à initié la connexion.
+
+**Demande**
+
+1. C->S "DISCONNECT:_jeton unique_"
+
+## Ping
+
+Le client doit émettre à interval régulier un ping au serveur afin de lui faire savoir qu'il est toujours présent.
+
+**Demande**
+
+1. C->S "PING:_jeton unique_"
