@@ -2,11 +2,30 @@
 
 Décrire le protocole de communication entre le client et le serveur.
 
-# Protocole
+# Format des trames
+
+Les trames sont envoyées au format texte entre le client et le serveur.
+
+Dans le document ci-dessous, elles sont encadrées par des guillemets qui ne font pas parti du contenu de la trame. Les paramètres variables de la trame sont indiqués en _itallique_ et doivent être remplacés (par des données énumérées listées en dessous  ou des variables).
+
+Le sens de l'envoi de la trame est défini à l'aide de la notation:
+* C->S pour client vers serveur
+* S->C pour serveur vers client
+
+# Cas de communication
 
 ## Connexion
-### Description
 
-_ _
+Le client se connecte au serveur pour la première fois
 
-2a.
+**Demande**
+
+1. C->S "CONNECT:_pseudo_"
+
+**Réponse positive**
+
+1. S->C "C_OK:_jeton unique_"
+
+**Réponse négative**
+
+1. S->C "C_ERR:_numero d'erreur_" //En cas d'échec
