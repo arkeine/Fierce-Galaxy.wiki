@@ -19,7 +19,7 @@ Les messages sont regroupées par groupes de fonctionnalité
 
 Le serveur peut envoyer au client un message d'erreur sous la forme suivante:
 
-1. S->C "ERROR:_code d'erreur_:_message optionnel_"
+1. S->C "ERROR**:**_code d'erreur_**:**_message optionnel_"
 
 
 ### Code d'erreur
@@ -42,19 +42,19 @@ Le client se connecte au serveur pour la première fois. Le serveur fourni un je
 
 Le client informe le serveur qu'il se déconnecte. Le client faisant la demande doit être celui qui à initié la connexion.
 
-1. C->S "DISCONNECT:_jeton unique_"
+1. C->S "DISCONNECT**:**_jeton unique_"
 
 ### Ping
 
 Le client peut émettre un ping sans effet au serveur. Cela permet de lui faire savoir qu'il est toujours présent, si il n'a pas fait d'autres communications récement.
 
-1. C->S "PING:_jeton unique_"
+1. C->S "PING**:**_jeton unique_"
 
 ## Autres commandes
 
 Les commandes des autres module de l'application doivent passer par l'authentification et donc le client doit les encapsuler dans la trame suivante
 
-1. C->S "COMMAND:_jeton unique_:_contenu de la commande_"
+1. C->S "COMMAND**:**_jeton unique_**:**_contenu de la commande_"
 
 Le contenu de la commande est libre.
 
