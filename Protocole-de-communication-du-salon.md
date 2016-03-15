@@ -60,7 +60,7 @@ Le client propriétaire du salon démarre la partie quand tout les joueurs sont 
 1. C->S "MAP**:**START"
 
 
-### Selection de couleur
+## Selection de couleur
 
 Le client défini la couleur de son camps
 
@@ -74,7 +74,7 @@ La couleur du camp peut avoir les valeurs suivantes:
 // TODO mettre plus de couleur
 
 
-### Selection de spawn
+## Selection de spawn
 
 Le client défini l'emplacement de départ de son camps
 
@@ -83,7 +83,7 @@ Le client défini l'emplacement de départ de son camps
 L'identifiant du noeud de départ est fourni via la description de la map
 
 
-### Changement de status
+## Changement de status
 
 Le client indique qu'il est prêt à commencer la partie
 
