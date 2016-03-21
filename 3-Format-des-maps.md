@@ -6,7 +6,7 @@ Les maps sont au format XML.
 
 Le fichier XML depuis la balise racine:
 
-    <root>
+    <root maxplayer="" name="" >
       <nodes>
         <node .../>
         <node .../>
